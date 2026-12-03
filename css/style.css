@@ -5,6 +5,10 @@
   --primary-dark: #6b150e;
   --bg: #f6f1e7;
   --paper: #e9dcc3;
+  --primary: #8f7e7d;
+  --primary-dark: #856d6b;
+  --bg: #e9dcc3;
+  --paper: #f6f1e7;
   --text: #2b1d16;
   box-sizing: border-box;
 }
@@ -107,3 +111,68 @@ nav a:hover {
 
 }
 
+h1, h2 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 900;
+}
+
+.script {
+  font-family: 'Caveat', cursive;
+  font-size: 1.6rem;
+}
+
+.label {
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 0.8rem;
+}
+
+.cover {
+  position: relative;
+  overflow: hidden;
+  background-color: #fff7ea;
+  border-radius: 20px;
+  min-height: 480px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+}
+
+.title {
+  font-family: 'Great Vibes', cursive;
+  font-weight: 400;
+  font-size: 5rem;
+  color: #8b6f4e;
+}
+
+.pill {
+  font-family: 'Montserrat', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 6px;
+  font-size: 0.85rem;
+  color: #8b6f4e;
+  border: 2px solid #8b6f4e;
+  border-radius: 30px;
+  padding: 8px 30px;
+}
+
+.doodle {
+  position: absolute;
+  width: 90px;
+  opacity: 0.85;
+}
+.d1 { transform: rotate(-15deg); }
+.d2 { transform: rotate(20deg); }
+.d3 { transform: rotate(-10deg); }
+.d4 { transform: rotate(15deg); }
+.d5 { transform: rotate(-20deg); }
+.d6 { transform: rotate(10deg); }
+
+.d1 { top: 20px;    left: 40px; }
+.d2 { top: 40%;     left: 20px; }
+.d3 { bottom: 20px; left: 60px; }
+.d4 { top: 20px;    right: 40px; }
+.d5 { top: 45%;     right: 25px; }
+.d6 { bottom: 20px; right: 50px; }
