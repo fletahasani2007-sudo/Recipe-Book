@@ -221,5 +221,19 @@ footer {
   width: 350px;
   height: 400px;
   object-fit: cover;
-  border-radius: 5px;
+  display: block;
+  border-radius: 20px;
+  margin-left: 60px;
+}
+.profile-icon a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 2px;
+  color: var(--primary);
+}
+
+.profile-icon svg {
+  width: 15px;
+  height: 15px;
 }
