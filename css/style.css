@@ -26,17 +26,16 @@ body{
 .wrap{
   padding: 72px 16px 0;
 }
-header{
+header {
+  background-color: var(--paper);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  box-shadow: 0 4px 20px rgba(43, 29, 22, 0.15);
   position: relative;
-  max-width: 1100px;
-  margin: 0 auto;
-  background: var(--primary);
-  color: var(--bg);
-  border-radius: clamp(32px, 9vw, 110px);
-  aspect-ratio: 2/1;
-  min-height: 360px;
+  z-index: 10;
 }
-
 
 .row,
 .nav{
