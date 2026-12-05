@@ -209,3 +209,17 @@ footer {
   font: inherit;
   cursor: pointer;
 }
+.cover {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 40px;
+}
+
+.cover img {
+  width: 350px;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 5px;
+}
