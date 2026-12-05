@@ -1,3 +1,6 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Tangerine:wght@400;700&display=swap');
+
 :root {
   --page: #ffffff;
   box-sizing: border-box;
@@ -24,39 +27,45 @@ body{
   font-family: "Nunito", "Helvetica Neue", Arial, sans-serif;
 }
 .wrap{
-  padding: 72px 16px 0;
+  padding: 0 16px;
 }
 header {
   background-color: var(--paper);
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 15px max(30px, calc((100% - 1100px) / 2));
+  padding: 14px 30px;
   box-shadow: 0 4px 20px rgba(43, 29, 22, 0.15);
   position: relative;
   z-index: 10;
 }
 
 .logo {
-  font-family: 'Playfair Display', serif;
-  font-weight: 900;
-  font-size: 1.8rem;
+  font-family: "Tangerine", cursive;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 50px;
   line-height: 1;
-  color: var(--primary);
+  color: #34251F;
   text-decoration: none;
+  display: block;
+  margin: 0;
 }
 
 nav ul {
   list-style: none;
   display: flex;
-  gap: 20px;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
 }
 
 nav a {
-  color: var(--text);
+  color: #34251F;
   text-decoration: none;
-  padding: 6px 10px;
+  padding: 8px 14px;
   border-radius: 4px;
+  font-size: 1.25rem;
 }
 
 nav a:hover {
@@ -145,7 +154,7 @@ footer {
   justify-content: flex-end;
   align-items: center;
   gap: 28px;
-  padding: 12px max(30px, calc((100% - 1100px) / 2));
+  padding: 12px 30px;
   background-color: var(--paper);
   font-size: 0.9rem;
 }
