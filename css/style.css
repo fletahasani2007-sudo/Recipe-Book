@@ -176,3 +176,11 @@ h1, h2 {
 .d4 { top: 20px;    right: 40px; }
 .d5 { top: 45%;     right: 25px; }
 .d6 { bottom: 20px; right: 50px; }
+
+footer {
+  text-align: center;
+  padding: 20px;
+  font-family: 'Sacramento', cursive;
+  font-size: 1.8rem;
+  color: var(--text);
+}
