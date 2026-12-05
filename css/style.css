@@ -180,7 +180,9 @@ h1, h2 {
 footer {
   text-align: center;
   padding: 20px;
+  color: var(--text);
+}
+.copyright {
   font-family: 'Sacramento', cursive;
   font-size: 1.8rem;
-  color: var(--text);
 }
