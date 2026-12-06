@@ -168,9 +168,9 @@ body {
   position: relative;
   z-index: 3;
   flex: 1;
-  min-height: 0;
-  width: 100%;
-  object-fit: cover;
+  min-height: auto;
+  width: 95%;
+  object-fit: contain;
   display: block;
   background-color: #2a211c;
   filter: contrast(1.05) saturate(0.92);
