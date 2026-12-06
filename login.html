@@ -1,6 +1,5 @@
-
 <!DOCTYPE html>
-<html lang="sq">
+<html lang="en">
 
 <head>
     <meta charset="UTF-8">
@@ -11,7 +10,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Nunito:wght@400;500;600;700&family=Tangerine:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="css/login.css">
 </head>
@@ -20,33 +19,40 @@
 
     <main class="login-page">
 
-        <div class="brand">
-            <img class="logoimg" src="images/logo.png" alt="Culinary Atelier">
-            <a href="index.html" class="logo">
-                Culinary
-                <span>Ateliere</span>
-            </a>
-        </div>
+        <!-- BRAND -->
+
+        <a href="index.html" class="logo">
+            Culinary
+            <span>Atelier</span>
+        </a>
+
+
+        <!-- LOGIN CONTAINER -->
 
         <section class="login-card">
 
             <div class="card-header">
 
                 <span class="eyebrow">
-                    MIRË SE VINI NË CULINARY ATELIERE
+                    WELCOME TO CULINARY ATELIER
                 </span>
 
-                <h1>Mirë se u ktheve!</h1>
+                <h1>Welcome back.</h1>
 
                 <p>
-                    Ju ftojmë të zbuloni me ne një botë me receta të mrekullueshme dhe frymëzim kulinar.
+                    Sign in to explore a world of
+                    beautiful recipes and culinary inspiration.
                 </p>
 
             </div>
 
+
+            <!-- LOGIN FORM -->
+
             <form action="#" method="post">
 
                 <div class="form-group">
+
                     <label for="email">Email address</label>
 
                     <input
@@ -57,9 +63,12 @@
                         autocomplete="email"
                         required
                     >
+
                 </div>
 
+
                 <div class="form-group">
+
                     <label for="password">Password</label>
 
                     <input
@@ -70,7 +79,9 @@
                         autocomplete="current-password"
                         required
                     >
+
                 </div>
+
 
                 <div class="form-options">
 
@@ -85,28 +96,43 @@
 
                 </div>
 
+
                 <button type="submit" class="login-button">
-                    Hyr
+                    Sign In
                     <span>→</span>
                 </button>
 
             </form>
 
+
+            <!-- REGISTER -->
+
             <div class="register-section">
-                <span>Nuk keni akoma llogari me ne?</span>
+
+                <span>New to Culinary Atelier?</span>
 
                 <a href="register.html">
-                    Krijoni një llogari
+                    Create an account
                 </a>
+
             </div>
+
 
             <div class="divider"></div>
 
+
             <a href="index.html" class="back-home">
-                ← Kthehu në faqen kryesore
+                ← Return to homepage
             </a>
 
         </section>
+
+
+        <!-- FOOTER -->
+
+        <div class="page-footer">
+            A LITTLE TASTE OF ELEGANCE
+        </div>
 
     </main>
 
