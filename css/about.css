@@ -77,7 +77,7 @@ body {
   font-family: 'Playfair Display', serif;
   font-style: italic;
   font-weight: 400;
-  font-size: clamp(2rem, 9.5vh, 4.4rem);
+  font-size: clamp(1.8rem, 8.6vh, 4rem);
   line-height: 1.05;
   margin-bottom: 2vh;
 }
@@ -85,7 +85,7 @@ body {
 .byline {
   font-family: 'Libre Baskerville', serif;
   font-weight: 700;
-  font-size: clamp(0.8rem, 1.9vh, 1rem);
+  font-size: clamp(0.75rem, 1.75vh, 0.92rem);
   letter-spacing: 1px;
   margin-bottom: 2.5vh;
 }
@@ -94,7 +94,7 @@ body {
   columns: 2;
   column-gap: 26px;
   font-family: 'Libre Baskerville', serif;
-  font-size: clamp(0.58rem, 1.55vh, 0.8rem);
+  font-size: clamp(0.54rem, 1.42vh, 0.74rem);
   line-height: 1.55;
   text-align: justify;
 }
@@ -107,7 +107,7 @@ body {
   float: left;
   font-family: 'Playfair Display', serif;
   font-style: italic;
-  font-size: clamp(2.6rem, 8vh, 4.2rem);
+  font-size: clamp(2.4rem, 7.3vh, 3.9rem);
   line-height: 0.8;
   padding: 6px 8px 0 0;
 }
@@ -132,7 +132,7 @@ body {
 
 .caption {
   font-family: 'Libre Baskerville', serif;
-  font-size: clamp(0.58rem, 1.5vh, 0.76rem);
+  font-size: clamp(0.54rem, 1.38vh, 0.7rem);
   line-height: 1.55;
   max-width: 340px;
 }
@@ -153,7 +153,7 @@ body {
   padding: 2.5vh 28px 2vh;
   font-family: 'Playfair Display', serif;
   font-weight: 700;
-  font-size: clamp(1.1rem, 4.2vh, 2.2rem);
+  font-size: clamp(1rem, 3.8vh, 2rem);
   letter-spacing: 3px;
   line-height: 1.25;
   color: #1a1a1a;
@@ -164,15 +164,16 @@ body {
   letter-spacing: 0;
 }
 
-/* Fotoja mbush pjesën e mbetur të faqes */
 .hero-img {
+  position: relative;
+  z-index: 3;
   flex: 1;
   min-height: 0;
   width: 100%;
   object-fit: cover;
   display: block;
   background-color: #2a211c;
-  filter: contrast(1.06) saturate(0.9) sepia(0.12);
+  filter: contrast(1.05) saturate(0.92);
 }
 
 /* ===== Telefon: aty lejohet scroll ===== */
@@ -194,7 +195,7 @@ body {
   .page-left {
     border-right: none;
     border-bottom: 1px solid #e4dccb;
-    padding: 28px 22px;
+      padding: clamp(16px, 3.5vh, 40px) clamp(18px, 2.7vw, 36px);
   }
 
   .text {
