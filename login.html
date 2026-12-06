@@ -1,5 +1,6 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="sq">
 
 <head>
     <meta charset="UTF-8">
@@ -10,7 +11,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Nunito:wght@400;500;600;700&family=Tangerine:wght@400;700&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="css/login.css">
 </head>
@@ -19,17 +20,20 @@
 
     <main class="login-page">
 
-        <a href="index.html" class="logo">
-            Culinary
-            <span>Ateliere</span>
-        </a>
+        <div class="brand">
+            <img class="logoimg" src="images/logo.png" alt="Culinary Atelier">
+            <a href="index.html" class="logo">
+                Culinary
+                <span>Ateliere</span>
+            </a>
+        </div>
 
         <section class="login-card">
 
             <div class="card-header">
 
                 <span class="eyebrow">
-                    Mirë se vini në Culinary Ateliere
+                    MIRË SE VINI NË CULINARY ATELIERE
                 </span>
 
                 <h1>Mirë se u ktheve!</h1>
@@ -39,10 +43,10 @@
                 </p>
 
             </div>
+
             <form action="#" method="post">
 
                 <div class="form-group">
-
                     <label for="email">Email address</label>
 
                     <input
@@ -53,12 +57,9 @@
                         autocomplete="email"
                         required
                     >
-
                 </div>
 
-
                 <div class="form-group">
-
                     <label for="password">Password</label>
 
                     <input
@@ -69,9 +70,7 @@
                         autocomplete="current-password"
                         required
                     >
-
                 </div>
-
 
                 <div class="form-options">
 
@@ -86,7 +85,6 @@
 
                 </div>
 
-
                 <button type="submit" class="login-button">
                     Hyr
                     <span>→</span>
@@ -95,21 +93,17 @@
             </form>
 
             <div class="register-section">
-
-                <span>Nuk keni akoma llogari me ne? </span>
+                <span>Nuk keni akoma llogari me ne?</span>
 
                 <a href="register.html">
                     Krijoni një llogari
                 </a>
-
             </div>
-
 
             <div class="divider"></div>
 
-
             <a href="index.html" class="back-home">
-                ← Kthehu në faqen kyresore
+                ← Kthehu në faqen kryesore
             </a>
 
         </section>
