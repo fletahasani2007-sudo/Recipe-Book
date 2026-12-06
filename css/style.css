@@ -464,10 +464,3 @@ footer {
   width: 15px;
   height: 15px;
 }
-.page-bg {
-  background-image:
-    linear-gradient(rgba(246, 241, 231, 0.55), rgba(246, 241, 231, 0.55)),
-    url('../images/culinary.jpg');
-  background-size: cover;
-  background-position: center;
-}
