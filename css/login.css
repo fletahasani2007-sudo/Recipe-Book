@@ -1,11 +1,4 @@
 
-/* =================================
-   CULINARY ATELIER - LOGIN PAGE
-================================= */
-
-
-/* GENERAL */
-
 * {
     margin: 0;
     padding: 0;
@@ -18,35 +11,22 @@ body {
 }
 
 
-/* MAIN BACKGROUND */
 
 .login-page {
     min-height: 100vh;
     width: 100%;
+    background-image: url("../images/backround.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 
     display: flex;
     justify-content: flex-end;
     align-items: center;
-
-    padding: 80px 11%;
-
-    position: relative;
-
-    background-image:
-        linear-gradient(
-            90deg,
-            rgba(246, 241, 231, 0.05),
-            rgba(246, 241, 231, 0.12)
-        ),
-        url("../images/french-dinner.png");
-
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
+    padding: 50px;
 }
 
 
-/* BRAND LOGO */
 
 .logo {
     position: absolute;
@@ -73,7 +53,6 @@ body {
 }
 
 
-/* LOGIN CARD */
 
 .login-card {
     width: 440px;
@@ -96,7 +75,6 @@ body {
 }
 
 
-/* CARD ANIMATION */
 
 @keyframes appear {
     from {
@@ -111,7 +89,6 @@ body {
 }
 
 
-/* HEADER */
 
 .eyebrow {
     display: block;
@@ -146,7 +123,6 @@ body {
 }
 
 
-/* FORM */
 
 form {
     display: flex;
@@ -199,7 +175,6 @@ form {
 }
 
 
-/* REMEMBER & FORGOT */
 
 .form-options {
     display: flex;
@@ -238,7 +213,6 @@ form {
 }
 
 
-/* LOGIN BUTTON */
 
 .login-button {
     width: 100%;
@@ -287,7 +261,6 @@ form {
 }
 
 
-/* REGISTER SECTION */
 
 .register-section {
     display: flex;
@@ -312,8 +285,6 @@ form {
 }
 
 
-/* DIVIDER */
-
 .divider {
     width: 100%;
     height: 1px;
@@ -324,7 +295,6 @@ form {
 }
 
 
-/* BACK HOME */
 
 .back-home {
     display: block;
@@ -344,7 +314,6 @@ form {
 }
 
 
-/* FOOTER */
 
 .page-footer {
     position: absolute;
@@ -359,7 +328,6 @@ form {
 }
 
 
-/* RESPONSIVE DESIGN */
 
 @media (max-width: 900px) {
 
