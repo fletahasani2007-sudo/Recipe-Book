@@ -1,0 +1,109 @@
+.register-page {
+    background-image: url("../images/recipe_image_2.jpg");
+    background-position: left center;
+}
+
+/* Fjalëkalimi me butonin Shfaq/Fshih brenda fushës */
+.password-wrap {
+    position: relative;
+}
+
+.password-wrap input {
+    padding-right: 80px;
+}
+
+.toggle-pass {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+
+    background: none;
+    border: none;
+
+    color: #8f6d66;
+    font-family: 'Nunito', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+
+    cursor: pointer;
+}
+
+.toggle-pass:hover {
+    color: #59463e;
+}
+
+.form-group select {
+    width: 100%;
+    padding: 15px 16px;
+
+    border: 1px solid #ded2c1;
+    border-radius: 7px;
+
+    background: #fffdf9;
+
+    font-family: 'Nunito', sans-serif;
+    font-size: 13px;
+    color: #59463e;
+
+    outline: none;
+}
+
+.form-group select:focus {
+    border-color: #8f7e7d;
+    box-shadow: 0 0 0 3px rgba(143, 126, 125, 0.10);
+}
+
+.level-group {
+    border: 1px solid #ded2c1;
+    border-radius: 7px;
+    padding: 12px 16px;
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 18px;
+}
+
+.level-group legend {
+    font-size: 13px;
+    font-weight: 700;
+    padding: 0 6px;
+}
+
+.level-group label {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+
+    font-size: 12px;
+    color: #806e65;
+    cursor: pointer;
+}
+
+.level-group input {
+    accent-color: #8f7e7d;
+}
+
+@media (max-height: 900px) {
+
+    .register-page {
+        padding: 20px 50px;
+    }
+
+    .register-page .login-card {
+        padding: 30px 40px;
+    }
+
+    .register-page .card-header h1 {
+        font-size: 34px;
+    }
+
+    .register-page .card-header p {
+        margin-bottom: 18px;
+        line-height: 1.6;
+    }
+
+    .register-page form {
+        gap: 13px;
+    }
+}

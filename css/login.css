@@ -1,5 +1,22 @@
+<<<<<<< HEAD
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Tangerine:wght@400;700&display=swap');
+/* =================================
+   CULINARY ATELIER - LOGIN PAGE
+================================= */
+
+
+/* GENERAL */
+
+
+=======
 
 @import url('https://fonts.googleapis.com/css2?family=Tangerine:wght@400;700&display=swap');
+<<<<<<< HEAD
+=======
+ bd2155074a802305cc562bc6747f8437381150c3
+>>>>>>> 635d8b3e09712a7fa3bb263706dc87bc1544fd85
+
+>>>>>>> 5c4fd4ace23ea3e8a36fb0fdceae20404a286214
 * {
     margin: 0;
     padding: 0;
@@ -29,23 +46,27 @@ body {
 
 
 
+.logoimg{
+  height: 70px;
+  width: auto;
+  display: block;
+}
 .logo {
     font-family: "Tangerine", cursive;
-  font-weight: 700;
-  font-style: normal;
+    font-weight: 700;
+    font-style: normal;
     position: absolute;
     top: 35px;
     left: 45px;
-
-    font-family: 'Playfair Display', serif;
-    font-size: 30px;
+    font-size: 50px;
     font-weight: 700;
     line-height: 1.05;
-
-    color: #75615b;
+    color: #34251F;
     text-decoration: none;
-
     transition: 0.3s;
+    display: flex;
+    align-items: center;
+    gap: 12px;
 }
 
 .logo span {
