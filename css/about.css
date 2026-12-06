@@ -211,3 +211,20 @@ body {
     height: 300px;
   }
 }
+.text {
+    width: 90%;
+    max-width: 550px;
+    margin: 50px auto 20;
+    text-align: left;
+}
+
+.text p {
+    text-align: left;
+    line-height: 1.7;
+    margin: 10 auto 30px;
+    max-width: 100%;
+}
+
+.text .dropcap {
+    text-align: left;
+}
