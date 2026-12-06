@@ -22,8 +22,6 @@
 }
 
 
-/* Kerko */ 
-
 .container {
   position: relative;
   box-sizing: border-box;
@@ -181,7 +179,7 @@ nav a:hover {
   color: var(--primary);
 }
 
-/*Postimet*/
+
 .posts{
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
@@ -465,4 +463,11 @@ footer {
 .profile-icon svg {
   width: 15px;
   height: 15px;
+}
+.page-bg {
+  background-image:
+    linear-gradient(rgba(246, 241, 231, 0.55), rgba(246, 241, 231, 0.55)),
+    url('../images/culinary.jpg');
+  background-size: cover;
+  background-position: center;
 }
