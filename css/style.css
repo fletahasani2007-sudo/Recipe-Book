@@ -131,7 +131,11 @@ header {
   z-index: 10;
   gap: 16px;
 }
-
+.logoimg{
+  height: 80px;
+  width: auto;
+  display: block;
+}
 .logo {
   font-family: "Tangerine", cursive;
   font-weight: 700;
