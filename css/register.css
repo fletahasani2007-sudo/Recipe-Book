@@ -1,7 +1,7 @@
 .register-page {
     background-image: url("../images/recipe book 3.jpg");
-    background-size: cover;
-    background-position: center center;
+    background-size: 100% 100%;
+    background-position: center;
     background-repeat: no-repeat;
 }
 /* Fjalëkalimi me butonin Shfaq/Fshih brenda fushës */
