@@ -211,20 +211,23 @@ body {
     height: 300px;
   }
 }
+/* ===== Paragrafat (ndryshoji këtu sa të duash) ===== */
 .text {
-    width: 90%;
-    max-width: 550px;
-    margin: 50px auto 20;
-    text-align: left;
+  width: 90%;                 /* sa e gjerë është kutia e tekstit */
+  max-width: 550px;           /* gjerësia maksimale */
+  margin: 30px auto 20px;     /* lart / anash / poshtë (çdo numër ka px) */
+  text-align: left;           /* left, justify ose center */
 }
 
 .text p {
-    text-align: left;
-    line-height: 1.7;
-    margin: 10 auto 30px;
-    max-width: 100%;
+  font-size: 0.72rem;         /* madhësia e shkronjave */
+  line-height: 1.7;           /* hapësira mes rreshtave */
+  letter-spacing: 0.2px;      /* hapësira mes shkronjave */
+  color: #2b1d16;             /* ngjyra e tekstit */
+  margin: 0 0 14px;           /* hapësira nën çdo paragraf */
+  text-align: left;
 }
 
 .text .dropcap {
-    text-align: left;
+  text-align: left;
 }
