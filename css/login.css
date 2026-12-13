@@ -1,5 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Tangerine:wght@400;700&display=swap');
-
 * {
     margin: 0;
     padding: 0;
@@ -11,20 +9,38 @@ body {
     color: #59463e;
 }
 
+<<<<<<< HEAD
+=======
+
+/* MAIN BACKGROUND */
+
+>>>>>>> c369b618e4753cf571b298eb429c7f4fc22b9d85
 .login-page {
     min-height: 100vh;
     width: 100%;
-    background-image: url("../images/backround.png");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
 
     display: flex;
     justify-content: flex-end;
     align-items: center;
-    padding: 50px;
+
+    padding: 80px 11%;
+
+    position: relative;
+
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(246, 241, 231, 0.05),
+            rgba(246, 241, 231, 0.12)
+        ),
+        url("../images/backround.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 
+<<<<<<< HEAD
 .brand{
   position: absolute;
   top: 20px;
@@ -39,17 +55,25 @@ body {
   height: 70px;
   width: auto;
 }
+=======
+
+/* BRAND LOGO */
+>>>>>>> c369b618e4753cf571b298eb429c7f4fc22b9d85
 
 .logo {
-  font-family: "Tangerine", cursive;
-  font-weight: 700;
-  font-style: normal;
-  font-size: 50px;
-  line-height: 1.05;
-  color: #34251F;
-  text-decoration: none;
-  transition: 0.3s;
-  display: block;
+    position: absolute;
+    top: 35px;
+    left: 45px;
+
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1.05;
+
+    color: #75615b;
+    text-decoration: none;
+
+    transition: 0.3s;
 }
 
 .logo span {
@@ -61,6 +85,7 @@ body {
 }
 
 
+/* LOGIN CARD */
 
 .login-card {
     width: 440px;
@@ -78,25 +103,7 @@ body {
         0 2px 8px rgba(43, 29, 22, 0.05);
 
     backdrop-filter: blur(10px);
-
-    animation: appear 0.7s ease;
 }
-
-
-
-@keyframes appear {
-    from {
-        opacity: 0;
-        transform: translateY(18px);
-    }
-
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
-
-
 
 .eyebrow {
     display: block;
@@ -131,6 +138,7 @@ body {
 }
 
 
+/* FORM */
 
 form {
     display: flex;
@@ -183,6 +191,7 @@ form {
 }
 
 
+/* REMEMBER & FORGOT */
 
 .form-options {
     display: flex;
@@ -221,6 +230,7 @@ form {
 }
 
 
+/* LOGIN BUTTON */
 
 .login-button {
     width: 100%;
@@ -269,6 +279,7 @@ form {
 }
 
 
+/* REGISTER SECTION */
 
 .register-section {
     display: flex;
@@ -293,6 +304,8 @@ form {
 }
 
 
+/* DIVIDER */
+
 .divider {
     width: 100%;
     height: 1px;
@@ -303,6 +316,7 @@ form {
 }
 
 
+/* BACK HOME */
 
 .back-home {
     display: block;
@@ -322,6 +336,7 @@ form {
 }
 
 
+/* FOOTER */
 
 .page-footer {
     position: absolute;
@@ -336,6 +351,7 @@ form {
 }
 
 
+/* RESPONSIVE DESIGN */
 
 @media (max-width: 900px) {
 
