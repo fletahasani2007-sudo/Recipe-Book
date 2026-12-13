@@ -83,27 +83,7 @@ body {
         0 2px 8px rgba(43, 29, 22, 0.05);
 
     backdrop-filter: blur(10px);
-
-    animation: appear 0.7s ease;
 }
-
-
-/* CARD ANIMATION */
-
-@keyframes appear {
-    from {
-        opacity: 0;
-        transform: translateY(18px);
-    }
-
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
-
-
-/* HEADER */
 
 .eyebrow {
     display: block;
