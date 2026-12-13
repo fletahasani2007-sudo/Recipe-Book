@@ -21,7 +21,83 @@
   box-sizing: border-box;
 }
 
+body{
+  margin: 0;
+  min-height: 100vh;
+  background: var(--page);
+  color: var(--text);
+  font-family: "Nunito", "Helvetica Neue", Arial, sans-serif;
+}
 
+.wrap{
+  padding: 0;
+}
+
+header {
+  background-color: var(--paper);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 30px;
+  box-shadow: 0 4px 20px rgba(43, 29, 22, 0.15);
+  position: relative;
+  z-index: 10;
+  gap: 16px;
+}
+/* LOGO */
+.logoimg{
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  height: 70px;
+  width: auto;
+}
+
+.logo {
+  font-family: "Tangerine", cursive;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 50px;
+  line-height: 1;
+  color: #34251F;
+  text-decoration: none;
+  display: block;
+  margin: 0;
+  padding-left: 40px;
+  position: relative;
+}
+
+/* Nav */
+nav{
+  margin-left: auto;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  color: #34251F;
+  text-decoration: none;
+  font-family: "EB Garamond", serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  padding: 8px 14px;
+  border-radius: 4px;
+  font-size: 21px;
+}
+
+nav a:hover {
+  color: var(--primary);
+}
+
+/* Kerko */
 .container {
   position: relative;
   box-sizing: border-box;
@@ -107,7 +183,19 @@
   fill: #f6f1e7;
   font-size: 1.3em;
 }
+.popular{
+  margin-left: 40px ;
+  margin-top: 60px;
+}
+.popular a{
+  display: inline-block;
+}
+.poptext{
+  padding-left: 50px;
+  font-family: ;
+}
 
+.img1{
 body{
   margin: 0;
   min-height: 100vh;
@@ -143,6 +231,8 @@ header {
   color: #75615b;
   text-decoration: none;
   display: block;
+  width: 160px;
+  height: auto;
   margin: 0;
 }
 
@@ -350,11 +440,32 @@ footer {
   text-align: center;
   padding: 20px;
   color: var(--text);
+  margin-top: 50px;
 }
 .copyright {
   font-family: 'Sacramento', cursive;
   font-size: 1.8rem;
 }
+
+.feedback{
+  display: inline-block;
+  padding: 10px 22px;
+  border: 2px solid var(--paper);
+  border-radius: 20px;
+  color: var(--text);
+  font-family: ;
+  transition: 0.1s;
+  text-decoration: none;
+}
+
+.feedback:hover{
+  background: white;
+  color: black;
+
+}
+
+
+/* ===== Top bar ===== */
 .topbar {
   width: 100%;
   display: flex;
@@ -425,22 +536,9 @@ footer {
   font: inherit;
   cursor: pointer;
 }
-.cover {
-  display: flex;
-  flex-direction: row;
-  justify-content: flex-start;
-  align-items: center;
-  padding: 40px;
-}
 
-.cover img {
-  width: 350px;
-  height: 400px;
-  object-fit: cover;
-  display: block;
-  border-radius: 20px;
-  margin-left: 80px;
-}
+
+
 .profile-icon a {
   display: flex;
   align-items: center;

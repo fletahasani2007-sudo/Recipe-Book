@@ -10,8 +10,6 @@ body {
 }
 
 
-/* MAIN BACKGROUND */
-
 .login-page {
     min-height: 100vh;
     width: 100%;
@@ -36,9 +34,21 @@ body {
     background-position: center;
     background-repeat: no-repeat;
 }
+.brand{
+  position: absolute;
+  top: 20px;
+  left: 0;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
 
+.logoimg{
+  display: block;
+  height: 70px;
+  width: auto;
+}
 
-/* BRAND LOGO */
 
 .logo {
     position: absolute;
@@ -65,7 +75,6 @@ body {
 }
 
 
-/* LOGIN CARD */
 
 .login-card {
     width: 440px;
@@ -171,7 +180,6 @@ form {
 }
 
 
-/* REMEMBER & FORGOT */
 
 .form-options {
     display: flex;
@@ -210,7 +218,7 @@ form {
 }
 
 
-/* LOGIN BUTTON */
+
 
 .login-button {
     width: 100%;
@@ -259,7 +267,6 @@ form {
 }
 
 
-/* REGISTER SECTION */
 
 .register-section {
     display: flex;
@@ -284,7 +291,7 @@ form {
 }
 
 
-/* DIVIDER */
+
 
 .divider {
     width: 100%;
@@ -296,7 +303,7 @@ form {
 }
 
 
-/* BACK HOME */
+
 
 .back-home {
     display: block;
@@ -316,7 +323,6 @@ form {
 }
 
 
-/* FOOTER */
 
 .page-footer {
     position: absolute;
@@ -331,7 +337,7 @@ form {
 }
 
 
-/* RESPONSIVE DESIGN */
+
 
 @media (max-width: 900px) {
 
