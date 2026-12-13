@@ -163,9 +163,9 @@ body {
 .hero-img {
   position: relative;
   z-index: 3;
-  min-height: 120%;
-  width: 100%;
-  object-fit: contain;
+  min-height: 40%;
+  width: 95%;
+  object-fit: cover;
   display: block;
   filter: contrast(1.05) saturate(0.92);
 }
@@ -201,7 +201,7 @@ body {
 
   .hero-img {
     flex: none;
-    height: 300px;
+    height: 400px;
   }
 }
 
@@ -227,16 +227,4 @@ body {
 header .logo {
   font-size:38px;
   font-weight: 600;
-}
-.masthead{
-  border: 1px solid #1a1a1a;
-  margin: 0 28px 16px;
-  padding: 10px 16px;
-}
-.hero-img{
-  border: 1px solid #1a1a1a;
-  padding: 8px;
-  background: #fbf8f1;
-  max-width: calc(100% - 56px);
-  margin: 0 auto;
 }
