@@ -417,7 +417,7 @@ footer {
 }
 
 .search button {
-  background-color: var(--text);
+  background-color: #75615b;
   color: white;
   border: none;
   border-radius: 30px;
