@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+    <head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feedback</title>
+  <link rel="stylesheet" href="feedback.css">
+  <head>
+    <body>
+        <header>
+    <img class="logoimg" src="images/chef hat.png" alt="Culinary Ateliere">
+    <a class="logo" href="index.html">Culinary<br>Ateliere</a>
+
+    <nav>
+      <ul>
+        <li><a href="index.html">Ballina</a></li>
+        <li><a href="about.html">Rreth nesh</a></li>
+        <li><a href="login.html">Hyr</a></li>
+        <li><a href="register.html">Regjistrohu</a></li>
+      </ul>
+    </nav>
+       </header>
+
+        <main>
+            <section class"feedback-card">
+
+                <h1>Feedback</h1>
+                <p class="feedback-intro">
+                    Trego mendimin per Culinary Ateliere. <br>
+                    Cdo sugjerim ndihmon ne permirsim<br> te kualitetit te sherbimit.
+                </p>
+
+                <form class="feedbackform" action="#" method="post">
+
+                    <div class="formgroup">
+                        <label class="formlabel" for="name">Emri</label>
+                        <input type="text" id="name" name="name" placeholder="Vendos Emrin" autocomplete="name" required>
+                    </div>
+
+                    <div class="formgroup">
+                        <label class="formlabel" for="email">Emaila</label>
+                        <input type="text" id="email" name="email" placeholder="Vendos Emailen" autocomplete="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="type">Lloji i Mesazhit</label>
+                        <select id="type" name="type">
+                            <option value="sugjeirm">Sugjerim</option>
+                            <option value="kompliment">Kompliment</option>
+                            <option value="problem">Problem me faqe</option>
+                            <option value="">Tjeter</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <span class="form-label" id="rating-label">Si e vlereson faqen?</span>
+                        <div class="rating" role="radiogroup" aria-labelledby="ratingLabel">
+                        <input type="radio" id="star5" name="rating" value="5"><label for="star5" title="5 yje"></label>
+                        <input type="radio" id="star4" name="rating" value="4"><label for="star4" title="4 yje"></label>
+                        <input type="radio" id="star3" name="rating" value="3"><label for="star3" title="3 yje"></label>
+                        <input type="radio" id="star2" name="rating" value="2"><label for="star2" title="2 yje"></label>
+                        <input type="radio" id="star1" name="rating" value="1"><label for="star1" title="1 yll"></label>
+                    </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="message">Mesazhi yt</label>
+                        <textarea id="message" name="message" placeholder="Shkruaj ketu mendimin tend" required></textarea>
+                    </div>
+
+                    <button type="submit" class="feedback-submit">Dergo</button>
+
+                </form>
+
+                <p class="feedbackthank" id="feedbackthank" hidden>
+                    Vleresojme gjithmon mendimin tuaj. Faleminderit!
+                </p>
+
+                <a href="index.html" class="back-home">Kthehu te ballina</a>
+
+               <footer>
+               <p>&copy; Copyright 2026 | Culinary Ateliere</p>
+               <i class="bi bi-telephone"> +123 456 7899</i>
+               </footer>
+
+            </section>
+        </main>
+
+        
+    </body>
+</html>
