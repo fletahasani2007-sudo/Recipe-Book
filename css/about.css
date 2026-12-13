@@ -1,4 +1,3 @@
-/* ===== Faqe fikse: pa scroll ===== */
 html,
 body {
   height: 100%;
@@ -63,7 +62,6 @@ body {
   min-height: 0;
 }
 
-/* ===== Faqja e majtë ===== */
 .page-left {
   display: flex;
   flex-direction: column;
@@ -112,7 +110,6 @@ body {
   padding: 6px 8px 0 0;
 }
 
-/* Vija me shigjetë poshtë faqes */
 .arrow {
   position: relative;
   height: 1px;
@@ -141,7 +138,6 @@ body {
   font-style: italic;
 }
 
-/* ===== Faqja e djathtë ===== */
 .page-right {
   display: flex;
   flex-direction: column;
@@ -173,8 +169,6 @@ body {
   display: block;
   filter: contrast(1.05) saturate(0.92);
 }
-
-/* ===== Telefon: aty lejohet scroll ===== */
 @media (max-width: 800px) {
   html,
   body {
@@ -229,4 +223,8 @@ body {
 
 .text .dropcap {
   text-align: left;
+}
+header .logo {
+  font-size:38px;
+  font-weight: 600;
 }
