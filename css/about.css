@@ -9,6 +9,39 @@ body {
 body {
   background-color: #15110f;
 }
+#navbar {
+    position: static;
+    width: auto;
+    padding: 0;
+    margin-top: 20px;
+    background: transparent;
+    margin-left: auto;
+}
+
+#navbar ul {
+    display: flex;
+    justify-content: flex-end;
+    gap: 30px;
+    list-style: none;
+}
+
+#navbar a {
+    color: #D9B98C;
+    text-decoration: none;
+    font-family: "Instrument Serif", serif;
+    font-weight:400;
+    font-style: normal;
+    font-size: 25px;
+    padding-bottom: 4px;
+    border-bottom: 2px solid transparent;
+
+}
+
+#navbar a:hover {
+    color: var(--gold);
+    
+    text-decoration: underline;
+}
 
 .about-main {
   display: block;
