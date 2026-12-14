@@ -127,8 +127,6 @@ body {
 }
 
 
-/* FORM */
-
 form {
     display: flex;
     flex-direction: column;
