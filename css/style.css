@@ -29,33 +29,39 @@ html{
   scroll-behavior: smooth;
 }
 header {
-  position: fixed;
+  position: absolute;
   top: 0;
   left: 0;
   width: 100%;
   padding: 20px 30px;
   display: flex;
   justify-content: space-between;
-  align-items: center;
+  align-items: flex-start;
   background: transparent;
   z-index: 1000;
 }
 html, body{
+  margin: 0;
   min-height: 100%;
 }
 
 body{
-  margin: 0;
   color: var(--text);
-  background: transparent;
+  background: var(--esspresso);
   font-family: "Libre Bakersville", serif;
   isolation: isolate;
 }
+main{
+  position: relative;
+  z-index: 1;
+}
 .wrap{
   position: relative;
-  z-index -1;
+  z-index: -1;
   min-height: 100vh;
 }
+
+
 .video{
   position: fixed;
   top: 0;
@@ -68,19 +74,10 @@ body{
 }
 
 /* LOGO */
-.logoimg{
-  position: fixed;
-  margin-top: 0;
-  margin-left: 0;
-  left: 20px;
-  top: 20px;
-  height: 65px;
-  width: auto;
-  z-index: 1001;
-}
+
 
 .logo{
-  position: fixed;
+  position: relative;
   top: 20px;
   left: 25px;
   z-index: 1001;
@@ -105,16 +102,7 @@ body{
     box-sizing: border-box;
 }
 
-.video {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100vh;
-    object-fit: cover;
-    z-index: 0;
-    pointer-events: none;
-}
+
 #navbar {
     position: static;
     width: auto;
@@ -149,6 +137,12 @@ body{
     text-decoration: underline;
 }
 
+.hero-spacer {
+  height: 100vh;
+  width: 100%;
+  position: relative;
+  background: transparent;
+}
 
 .sheet{
   position: relative;
@@ -189,7 +183,7 @@ body{
   }
 }
 
-popular-grid{
+.popular-grid{
   display: flex;
   justify-content: center;
   align-items: center;
@@ -198,7 +192,7 @@ popular-grid{
 .pop{
   text-align: center;
 }
-.popp-img {
+.pop-img {
   width: 100%;
   display: block;
   filter: drop-shadow(0 18px 18px rgba(52, 37, 31, .35));
@@ -213,27 +207,186 @@ popular-grid{
 .pop-center {
   width: 38%;
   z-index: 2;
-  
+}
+.pop-side {
+  width: 30%;
+}
+.pop-left{
+  margin-right: -4%;
+}
+.pop-right{
+  margin-left: -4%;
+}
+.upload-form {
+  display: inline-flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 24px;
+  border: 2px dashed var(--primary);
+  border-radius: 40px;
+}
+.upload-form input[type="file"] { font-family: inherit; color: var(--primary-dark); }
+.upload-form input[type="file"]::file-selector-button {
+  font-family: inherit;
+  padding: 8px 18px;
+  margin-right: 12px;
+  border: none;
+  border-radius: 20px;
+  background: var(--bg);
+  color: var(--text);
+  cursor: pointer;
 }
 
+.gallery {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 16px;
+}
+.gallery img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0,0,0,.18);
+  animation: pop-in .5s ease;
+}
 
+@keyframes pop-in { from { opacity: 0; transform: scale(.85); } }
 
+.recipes {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 40px;
+  align-items: center;
+  background: var(--bg);
+  border-radius: 28px;
+  padding: 36px;
+  margin-bottom: 30px;
+}
 
-
-
-
-.cover {
-  position: relative;
-  overflow: hidden;
-  background-color: #fff7ea;
-  border-radius: 20px;
-  min-height: 480px;
-  display: flex;
-  flex-direction: column;
+.dish{
+  text-align: center;
+}
+.dish i {
+  display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 24px;
+  width: 140px; height: 140px;
+  font-size: 4.2rem;
+  border-radius: 50%;
+  background: var(--paper);
+  color: var(--primary-dark);
+  box-shadow: inset 0 0 0 3px var(--gold);
 }
+.dish h3 {
+  font-family: "Instrument Serif", serif;
+  font-weight: 400;
+  font-size: 2rem;
+  margin-top: 16px;
+}
+
+.recipe-body h4 {
+  font-family: "Instrument Serif", serif;
+  font-weight: 400;
+  font-size: 1.6rem;
+  margin-bottom: 10px;
+}
+.ingredients { list-style: none; margin-bottom: 20px; }
+.ingredients li { padding: 7px 0; border-bottom: 1px dotted var(--primary); }
+
+.process-btn {
+  font-family: inherit;
+  font-size: 1rem;
+  padding: 10px 24px;
+  border: none;
+  border-radius: 30px;
+  background: var(--espresso);
+  color: var(--paper);
+  cursor: pointer;
+  transition: background .2s;
+}
+.process-btn:hover { background: var(--primary-dark); }
+.process-btn i { display: inline-block; transition: transform .3s; }
+
+.process summary{
+  list-style: none;
+  display: inline-block;
+}
+.process summary::-webkit-detail-marker{
+  display: none;
+}
+.process[open] .process-btn i {
+  transform: rotate(180deg);
+}
+.process ol{
+  padding: 18px 0 0 22px;
+}
+.process li{
+  margin-bottom: 8px;
+  line-height: 1.6;
+}
+
+footer {
+  margin-top: 60px;
+  background: var(--espresso);
+  color: var(--paper);
+  padding: 60px 6vw 24px;
+  border-radius: 48px 48px 0 0;
+}
+.footer-grid {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr;
+  gap: 40px;
+}
+.footer-logo {
+  font-family: "Tangerine", cursive;
+  font-size: 3rem;
+  color: var(--gold);
+}
+.footer-brand p { margin-top: 8px; font-style: italic; opacity: .8; }
+
+footer h5 {
+  font-family: "Instrument Serif", serif;
+  font-weight: 400;
+  font-size: 1.4rem;
+  color: var(--gold);
+  margin-bottom: 14px;
+}
+.footer-links, .footer-contact { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
+footer a { color: var(--paper); text-decoration: none; transition: color .2s; }
+footer a:hover { color: var(--gold); }
+
+.phone { display: flex; align-items: center; gap: 8px; white-space: nowrap; }
+
+.feedback {
+  display: inline-block;
+  margin-top: 6px;
+  padding: 10px 22px;
+  border: 2px solid var(--gold);
+  border-radius: 20px;
+  transition: background .2s, color .2s;
+}
+footer .feedback:hover { background: var(--gold); color: var(--espresso); }
+
+.copyright {
+  max-width: 1100px;
+  margin: 40px auto 0;
+  padding-top: 20px;
+  border-top: 1px solid rgba(246,241,231,.2);
+  text-align: center;
+  font-size: .85rem;
+  opacity: .7;
+}
+
+
+
+
+
 
 .title {
   font-family: 'Great Vibes', cursive;
@@ -252,64 +405,3 @@ popular-grid{
 
 
 
-footer {
-  text-align: center;
-  padding: 20px;
-  color: var(--text);
-  margin-top: 50px;
-}
-.copyright {
-  font-family: 'Sacramento', cursive;
-  font-size: 1.8rem;
-}
-
-.feedback{
-  display: inline-block;
-  padding: 10px 22px;
-  border: 2px solid var(--paper);
-  border-radius: 20px;
-  color: var(--text);
-  transition: 0.1s;
-  text-decoration: none;
-}
-
-.feedback:hover{
-  background: white;
-  color: black;
-
-}
-
-.phone {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  color: var(--text);
-  text-decoration: none;
-  white-space: nowrap;
-}
-
-.phone svg {
-  width: 18px;
-  height: 18px;
-  color: #75615b;
-}
-
-.profile-icon a {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 6px 2px;
-  color: var(--primary);
-}
-
-.profile-icon svg {
-  width: 15px;
-  height: 15px;
-}
-.site-bg {
-  background-image:
-    linear-gradient(rgba(246, 241, 231, 0.55), rgba(246, 241, 231, 0.55)),
-    url('../images/culinary.jpg');
-  background-size: cover;
-  background-position: center;
-}
