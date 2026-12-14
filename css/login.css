@@ -74,8 +74,6 @@ body {
     color: #a17f76;
 }
 
-
-
 .login-card {
     width: 440px;
 
@@ -177,8 +175,6 @@ form {
         0 0 0 3px rgba(143, 126, 125, 0.10);
 }
 
-
-
 .form-options {
     display: flex;
     justify-content: space-between;
@@ -214,8 +210,6 @@ form {
     color: #59463e;
     text-decoration: underline;
 }
-
-
 
 
 .login-button {
@@ -264,8 +258,6 @@ form {
     transform: translateX(5px);
 }
 
-
-
 .register-section {
     display: flex;
     justify-content: center;
@@ -288,9 +280,6 @@ form {
     text-decoration: underline;
 }
 
-
-
-
 .divider {
     width: 100%;
     height: 1px;
@@ -299,10 +288,6 @@ form {
 
     margin: 25px 0 18px;
 }
-
-
-
-
 .back-home {
     display: block;
 
@@ -320,8 +305,6 @@ form {
     color: #59463e;
 }
 
-
-
 .page-footer {
     position: absolute;
 
@@ -333,9 +316,6 @@ form {
 
     color: #75615b;
 }
-
-
-
 
 @media (max-width: 900px) {
 
@@ -351,36 +331,28 @@ form {
     }
 
 }
-
-
 @media (max-width: 480px) {
-
-    .login-page {
+ .login-page {
         padding: 100px 18px 70px;
     }
-
-    .login-card {
+ .login-card {
         padding: 35px 25px;
     }
-
-    .card-header h1 {
+ .card-header h1 {
         font-size: 34px;
     }
-
-    .logo {
+ .logo {
         top: 25px;
         left: 25px;
         font-size: 25px;
     }
-
-    .page-footer {
+ .page-footer {
         left: 25px;
         bottom: 18px;
         font-size: 8px;
     }
-
-    .form-options {
+.form-options {
         font-size: 11px;
-    }
+  }
 
 }
