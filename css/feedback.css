@@ -1,145 +1,96 @@
 
-.feedback-card{
-    width: calc(100% - 60px);
-    max-width: 640px;
-    margin: 60px auto 30px;
-    padding: 44px;
-    background-color: #fff7ea;
-    border-radius: 20px;
-    box-shadow: 0 6px 24px rgba(43, 29, 22, 0.12);
+.feedback-page {
+  background-image: url("../images/bg.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
 }
 
-.feedback-card h1 {
-    margin: 0 0 8px;
-    font-family: "Tangerine", cursive;
-    font-weight: 700;
-    font-size: 56px;
-    line-height: 1;
-    color: #34251F;
-}
-
-.feedback-intro{
-    margin: 0 0 28px;
-    color: #6b5a50;
-    line-height: 1.6;
-}
-
-.form-group{
-    margin-bottom: 20px;
-}
-
-.form-label{
-    display: block;
-    margin-bottom: 8px;
-    font-weight: 700;
-    font-size: 0.95rem;
-}
-
-.form-group input[type="text"],
-.form-group input[type="email"],
-.form-group select,
 .form-group textarea {
-    width: 100%;
-    padding: 13px 16px;
-    font: inherit;
-    color: var(--text);
-    background: #fffdf8;
-    border-radius: 12px;
-    outline: none;
-    transition: border-color 0.2s; 
+  width: 100%;
+  min-height: 130px;
+  padding: 15px 16px;
+  border: 1px solid #ded2c1;
+  border-radius: 7px;
+  background: #fffdf9;
+  font-family: 'Nunito', sans-serif;
+  font-size: 13px;
+  color: #59463e;
+  outline: none;
+  resize: vertical;
 }
 
-.form-group input::placeholder,
-.form-group textarea::placeholder {
-    color: #a39388;
-}
-
-.form-group input:focus,
-.form-group select:focus,
 .form-group textarea:focus {
-    border-color: #8c1c13;
+  border-color: #8f7e7d;
+  box-shadow: 0 0 0 3px rgba(143, 126, 125, 0.10);
 }
 
-.form-group textarea{
-    min-height: 140px;
-    resize: vertical;
+.form-group textarea::placeholder {
+  color: #a39388;
 }
 
-.rating{
-    display: flex;
-    flex-direction: row-reverse;
-    justify-content: flex-end;
-    gap: 4px;
+
+.rating-title {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 13px;
+  font-weight: 700;
 }
 
-.rating input{
-    position: absolute;
-    opacity: 0;
-    width: 1px;
-    height: 1px;
+.form-group .rating {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: flex-end;
+  gap: 4px;
 }
 
-.rating label{
-    font-size: 34px;
-    line-height: 1;
-    color: #d9c9ab;
-    cursor: pointer;
-    transition: color 0.15s;
+.form-group .rating input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  border: 0;
 }
 
-.rating input:checked ~ label,
-.rating label:hover,
-.rating label:hover ~ label {
-    color: #c9a063;
+.form-group .rating label {
+  margin: 0;
+  font-size: 32px;
+  font-weight: 400;
+  line-height: 1;
+  color: #d9c9ab;
+  cursor: pointer;
+  transition: color 0.15s;
 }
 
-.rating input:focus-visible + label{
-    outline: 2px solid #8c1c13;
-    outline-offset: 2px;
-    border-radius: 4px;
+.form-group .rating input:checked ~ label,
+.form-group .rating label:hover,
+.form-group .rating label:hover ~ label {
+  color: #c9a063;
 }
 
-.feedback-submit{
-    width: 100%;
-    background: var(--text);
-    color: #fff;
-    border: none;
-    border-radius: 30px;
-    padding: 14px;
-    font: inherit;
-    font-weight: 700;
-    cursor: pointer;
-    transition: background 0.2s;
+.form-group .rating input:focus-visible + label {
+  outline: 2px solid #8f7e7d;
+  outline-offset: 2px;
+  border-radius: 4px;
 }
 
-.feedback-submit:hover{
-    background: #8c1c13;
+.feedbackthanks {
+  margin: 20px 0 0;
+  text-align: center;
+  font-size: 1.05rem;
+  line-height: 1.6;
 }
 
-.feedbachthanks{
-    margin: 0;
-    padding: 28px 0 8px;
-    text-align: center;
-    font-size: 1.15rem;
-    line-height: 1.6;
+.feedback-footer {
+  text-align: center;
+  padding: 20px;
+  background: #75615b;
+  color: #f6f1e7;
+  font-family: 'Nunito', sans-serif;
+  font-size: 0.9rem;
 }
 
-.back-home{
-    display: block;
-    width: fit-content;
-    margin: 24px auto 0;
-    color: var(--primary);
-    text-decoration: none;
-    font-size: 0.95rem;
-}
-
-.back-home:hover{
-    text-decoration: underline;
-}
-
-@media (max-width: 700px) {
-    .feedback-card {
-        margin-top: 30px;
-        padding: 28px;
-    }
+.feedback-footer p {
+  margin: 4px 0;
 }

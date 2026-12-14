@@ -1,68 +1,89 @@
 <!DOCTYPE html>
-<html>
-    <head>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Feedback</title>
+  <title>Feedback | Culinary Ateliere</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/login.css">
   <link rel="stylesheet" href="css/feedback.css">
-  <link rel="stylesheet" href="css/style.css">
-    </head>
-    <body>
+</head>
 
-        <main>
-            <section class="feedback-card">
+<body>
 
-                <h1>Feedback</h1>
-                <p class="feedback-intro">
-                    Trego mendimin per Culinary Ateliere. <br>
-                    Cdo sugjerim ndihmon ne permirsim<br> te kualitetit te sherbimit.
-                </p>
+  <main class="login-page feedback-page">
 
-                <form class="feedbackform" action="#" method="post">
+    <a href="index.html" class="logo">
+      Culinary
+      <span>Ateliere</span>
+    </a>
 
-                    <div class="form-group">
-                        <label class="form-label" for="name">Emri</label>
-                        <input type="text" id="name" name="name" placeholder="Vendos Emrin:" autocomplete="name" required>
-                    </div>
+    <section class="login-card">
 
-                    <div class="form-group">
-                        <label class="form-label" for="email">Email</label>
-                        <input type="email" id="email" name="email" placeholder="Vendos Emailen:" autocomplete="email" required>
-                    </div>
+      <div class="card-header">
+        <span class="eyebrow">Mendimi juaj ka rëndësi</span>
+        <h1>Feedback</h1>
+        <p>
+          Trego mendimin për Culinary Ateliere. Çdo sugjerim ndihmon
+          në përmirësimin e cilësisë së shërbimit.
+        </p>
+      </div>
 
-                    <div class="form-group">
-                        <span class="form-label" id="rating-label">Si e vlereson faqen?</span>
-                        <div class="rating" role="radiogroup" aria-labelledby="rating-label">
-                        <input type="radio" id="star5" name="rating" value="5"><label for="star5" title="5 yje">★</label>
-                        <input type="radio" id="star4" name="rating" value="4"><label for="star4" title="4 yje">★</label>
-                        <input type="radio" id="star3" name="rating" value="3"><label for="star3" title="3 yje">★</label>
-                        <input type="radio" id="star2" name="rating" value="2"><label for="star2" title="2 yje">★</label>
-                        <input type="radio" id="star1" name="rating" value="1"><label for="star1" title="1 yll">★</label>
-                    </div>
-                    </div>
+      <form action="#" method="post">
 
-                    <div class="form-group">
-                        <label class="form-label" for="message">Mesazhi yt</label>
-                        <textarea id="message" name="message" placeholder="Shkruaj ketu mendimin tend:" required></textarea>
-                    </div>
+        <div class="form-group">
+          <label for="name">Emri</label>
+          <input type="text" id="name" name="name" placeholder="Vendos emrin" autocomplete="name" required>
+        </div>
 
-                    <button type="submit" class="feedback-submit">Dergo</button>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="Vendos email-in" autocomplete="email" required>
+        </div>
 
-                </form>
+        <div class="form-group">
+          <span class="rating-title" id="rating-label">Si e vlerëson faqen?</span>
+          <div class="rating" role="radiogroup" aria-labelledby="rating-label">
+            <input type="radio" id="star5" name="rating" value="5"><label for="star5" title="5 yje">★</label>
+            <input type="radio" id="star4" name="rating" value="4"><label for="star4" title="4 yje">★</label>
+            <input type="radio" id="star3" name="rating" value="3"><label for="star3" title="3 yje">★</label>
+            <input type="radio" id="star2" name="rating" value="2"><label for="star2" title="2 yje">★</label>
+            <input type="radio" id="star1" name="rating" value="1"><label for="star1" title="1 yll">★</label>
+          </div>
+        </div>
 
-                <p class="feedbackthanks" id="feedbackthanks" hidden>
-                    Vleresojme gjithmon mendimin tuaj. Faleminderit!
-                </p>
+        <div class="form-group">
+          <label for="message">Mesazhi yt</label>
+          <textarea id="message" name="message" placeholder="Shkruaj këtu mendimin tënd" required></textarea>
+        </div>
 
-                <a href="index.html" class="back-home">Kthehu te ballina</a>
+        <button type="submit" class="login-button">
+          Dërgo
+          <span>→</span>
+        </button>
 
-            </section>
-        </main>
+      </form>
 
-             <footer>
-               <p>&copy; Copyright 2026 | Culinary Ateliere</p>
-               <i class="bi bi-telephone"> +123 456 7899</i>
-               </footer>
+      <p class="feedbackthanks" id="feedbackthanks" hidden>
+        Vlerësojmë gjithmonë mendimin tuaj. Faleminderit!
+      </p>
 
-        
-    </body>
+      <div class="divider"></div>
+
+      <a href="index.html" class="back-home">← Kthehu në faqen kryesore</a>
+
+    </section>
+
+  </main>
+
+  <footer class="feedback-footer">
+    <p>&copy; Copyright 2026 | Culinary Ateliere</p>
+    <p>+123 456 7899</p>
+  </footer>
+
+</body>
 </html>
