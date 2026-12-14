@@ -74,8 +74,6 @@ main{
   min-height: 100vh;
 }
 
-/* LOGO */
-
 
 .logo{
   position: relative;
@@ -94,8 +92,6 @@ main{
   gap: 14px;
   text-decoration: none;
 }
-
-/* Nav */
 
 * {
     margin: 0;
@@ -183,9 +179,6 @@ main{
     animation-range: entry var(--s, 0%) entry calc(var(--s, 0%) + 60%);
   }
 }
-
-
-/* POPULAR RECIPES SECTION */
 .populars {
     width: 100%;
     padding: 60px 5% 80px;
@@ -271,8 +264,6 @@ main{
   margin-bottom: 35px;
   color: var(--text);
 }
-
-/* Gallery */
 
 .gallery {
   max-width: 1150px;
@@ -565,12 +556,6 @@ footer .feedback:hover {
   font-size: .85rem;
   opacity: .7;
 }
-
-
-
-
-
-
 .title {
   font-family: 'Great Vibes', cursive;
   font-weight: 400;
