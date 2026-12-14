@@ -229,6 +229,13 @@ main{
     display: block;
     position: static;
 }
+.pop img.pasta-img {
+    width: 70%;
+    height: 240px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+}
 
 .pop-side,
 .pop-center,
@@ -381,14 +388,11 @@ main{
   flex-direction: column;
   gap: 30px;
   align-items: stretch;
-
   width: 100%;
   max-width: none;
   margin: 0;
   padding: 40px 6vw;
-
   background: var(--bg);
-  border-radius: 28px 28px 0 0;
 }
 .recipes .section-title {
   text-align: center;
@@ -404,6 +408,13 @@ main{
 
 .dish{
   text-align: center;
+}
+.dish img{
+  width: 140px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #d4b77e;
 }
 .dish i {
   display: inline-flex;
