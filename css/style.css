@@ -86,6 +86,10 @@ main{
   color: white;
   text-decoration: none;
 }
+
+.logo:hover{
+  color: var(--gold);
+}
 .brand{
   display: float;
   align-items: center;
@@ -567,12 +571,7 @@ footer .feedback:hover {
   font-size: .85rem;
   opacity: .7;
 }
-.title {
-  font-family: 'Great Vibes', cursive;
-  font-weight: 400;
-  font-size: 5rem;
-  color: #8b6f4e;
-}
+
 
 
 
