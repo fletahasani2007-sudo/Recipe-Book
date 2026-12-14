@@ -79,22 +79,90 @@
   border-radius: 4px;
 }
 
-.feedbackthanks {
-  margin: 20px 0 0;
-  text-align: center;
-  font-size: 1.05rem;
-  line-height: 1.6;
+
+:root { interpolate-size: allow-keywords; }
+@supports selector(::details-content) {
+  .process::details-content {
+    block-size: 0;
+    overflow: hidden;
+    transition: block-size .4s ease, content-visibility .4s allow-discrete;
+  }
+  .process[open]::details-content { block-size: auto; }
 }
 
-.feedback-footer {
-  text-align: center;
-  padding: 20px;
-  background: #75615b;
-  color: #f6f1e7;
-  font-family: 'Nunito', sans-serif;
-  font-size: 0.9rem;
+
+footer {
+  margin-top: 60px;
+  background: var(--espresso);
+  color: var(--paper);
+  padding: 60px 6vw 24px;
+  border-radius: 48px 48px 0 0;
+}
+.footer-grid {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr;
+  gap: 40px;
+}
+.footer-logo {
+  font-family: "Tangerine", cursive;
+  font-size: 3rem;
+  color: var(--gold);
+}
+.footer-brand p { 
+  margin-top: 8px; 
+  font-style: italic; 
+  opacity: .8; 
 }
 
-.feedback-footer p {
-  margin: 4px 0;
+footer h5 {
+  font-family: "Instrument Serif", serif;
+  font-weight: 400;
+  font-size: 1.4rem;
+  color: var(--gold);
+  margin-bottom: 14px;
+}
+.footer-links, .footer-contact { 
+  display: flex; 
+  flex-direction: column; 
+  align-items: flex-start;
+  gap: 10px; 
+}
+footer a { 
+  color: var(--paper); 
+  text-decoration: none; 
+  transition: color .2s; 
+}
+footer a:hover { 
+  color: var(--gold); 
+}
+
+.phone { 
+  display: flex; 
+  align-items: center; 
+  gap: 8px; 
+  white-space: nowrap; }
+
+.feedback {
+  display: inline-block;
+  margin-top: 6px;
+  padding: 10px 22px;
+  border: 2px solid var(--gold);
+  border-radius: 20px;
+  transition: background .2s, color .2s;
+}
+footer .feedback:hover { 
+  background: var(--gold); 
+  color: var(--espresso); 
+}
+
+.copyright {
+  max-width: 1100px;
+  margin: 40px auto 0;
+  padding-top: 20px;
+  border-top: 1px solid rgba(246,241,231,.2);
+  text-align: center;
+  font-size: .85rem;
+  opacity: .7;
 }
